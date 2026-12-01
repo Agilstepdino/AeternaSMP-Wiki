@@ -8,7 +8,7 @@ Welcome to the Aeterna Nation Registration Wiki. This guide covers the step-by-s
 
 Before drawing your borders, determine how much territory your nation is eligible to claim based on your Discord server's member count.
 
-* **Base Formula:** `1 member = 2,000 km²`
+* **Starting at :** `1 member = 2,000 km²`
 * **Maximum Starting Cap:** `45,000 km²`
 * **Media Account Bonus:** `+10,000 km²` (up to `55,000 km²` total)
 
@@ -17,7 +17,7 @@ If you claim the extra `10,000 km²` using a media account, you must meet the fo
 1. Post at least **twice a week** about your nation in Aeterna.
 2. Properly mention **Aeterna** in your posts.
 
-> **Penalty:** Failing to meet these posting conditions will result in your land shrinking or a minus penalty applied to your first expansion.
+> **Penalty:** Failing to meet these posting conditions for your media account will result in your land shrinking or a minus penalty applied to your first expansion.
 
 ---
 
