@@ -32,10 +32,11 @@ All territorial claims must be measured using the **CalcMaps** website so staff 
 ### Claim Screenshot Examples
 
 **Valid Claim (Size Info Included):**
-![Valid Claim Example](https://cdn.discordapp.com/attachments/1574817468814331955/1574819613839982727/image.png?ex=6b10430e&is=6b0ef18e&hm=cbbfa3ce3d2eefb4c2e64d6cf5ef5e30949a243e2ce234f9f4ebc2ac49eb9601&)
+![Valid Claim Example](https://cdn.discordapp.com/attachments/1574817468814331955/1574819607620096141/image.png?ex=6b10430d&is=6b0ef18d&hm=e4ec83e55d46fc9d197180e001df27d083c680bc27e42a7f7405201614edd15a&)
 
 **Invalid Claim (Missing Size Info):**
-![Invalid Claim Example](https://cdn.discordapp.com/attachments/1574817468814331955/1574819607620096141/image.png?ex=6b10430d&is=6b0ef18d&hm=e4ec83e55d46fc9d197180e001df27d083c680bc27e42a7f7405201614edd15a&)
+![Invalid Claim Example](https://cdn.discordapp.com/attachments/1574817468814331955/1574819613839982727/image.png?ex=6b10430e&is=6b0ef18e&hm=cbbfa3ce3d2eefb4c2e64d6cf5ef5e30949a243e2ce234f9f4ebc2ac49eb9601&)
+
 
 ---
 
