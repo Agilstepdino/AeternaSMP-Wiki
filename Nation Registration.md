@@ -64,3 +64,10 @@ Media account: (if you have one)
 Experience (you can use other geopol servers for this):
 
 Who to ping: @Nation Manager
+```
+
+---
+
+## You're done 
+Wait until a nation Manager answers you and answer them if they ask any complementary informations :)
+
