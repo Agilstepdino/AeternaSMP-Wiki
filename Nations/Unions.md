@@ -129,11 +129,7 @@ Before submitting, make sure you have:
 **Additional Information:** (Optional)
 
 **Note/Rules:**
-- All participating nation leaders must agree to the union before it can be approved.
 
-- Use common sense please, no unions will be accepted if they are not bordering by land ( Except bordering by sea, although that comes with regulations too!)
 
-- No unions will be accepted if it is purely for claiming more land / doing illegal expansions, I will know if the union was solely based on pre-planed union / illegal expansion.
-
-- If there is a gap / area of unclaimed land inside the new unified nation it doesnt automatically makes that land yours, it will remain as unclaimed land no matter how hideous it looks.
+**Nation manager ping** <@&1544663174656041080>  
 ```
