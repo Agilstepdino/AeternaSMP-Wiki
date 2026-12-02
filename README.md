@@ -10,7 +10,7 @@ Welcome to the unofficial Aeterna documentation.
 <p align="center">
   <a href="Nations/Nation.md"><img src="Assets/btn-nations.svg" alt="Nation" /></a>
   &nbsp;&nbsp;
-  <a href="Crafrs/Craft.md"><img src="Assets/btn-crafts.svg" alt="Crafts" /></a>
+  <a href="Crafts/Craft.md"><img src="Assets/btn-crafts.svg" alt="Crafts" /></a>
   &nbsp;&nbsp;
   <a href="Plugins/Plugin.md"><img src="Assets/btn-plugin.svg" alt="/Plugins" /></a>
 </p>
