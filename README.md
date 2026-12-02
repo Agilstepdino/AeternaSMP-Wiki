@@ -1,3 +1,5 @@
+<meta name="google-site-verification" content="D2FYtqcfzEH1J2SD3Nu86AXnkd9W9YqdoUjABu0Idbw" />
+
 <p align="center">
   <img src="Assets/wiki.png" alt="AeternaSMP Wiki - Wiki and Help" width="800" />
 </p>
