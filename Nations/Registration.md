@@ -39,6 +39,9 @@ All territorial claims must be measured using the **CalcMaps** website so staff 
 2. Draw your nation's borders within your allowed `km²` limit.
 3. Take a screenshot of your map **ensuring the size information bar at the top is clearly visible**.
 
+*Please note that if you have issues with creating a calcmap, please do your registration without the calcmap and outline the land you want on the map in #map*
+
+
 ### Claim Screenshot Examples
 
 **Valid Claim (Size Info Included):**
