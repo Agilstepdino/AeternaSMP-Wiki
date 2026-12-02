@@ -17,6 +17,7 @@
 
 ### [Registration](Registration.md)
 <a href="regloopwhole.md">**How to not Nation Registrering loopwhole**</a>
+
 Start your nation on Aeterna and submit your official application. Starting territory is calculated at `2,000 km²` per member up to a `45,000 km²` cap, with an optional `+10,000 km²` media bonus if you post at least twice a week about your nation and properly mention Aeterna. Draw your borders on CalcMaps with the size information clearly visible, attach your flag and claim images, complete every required field in the registration template, and ping `@Nation Manager` for review.
 
 
