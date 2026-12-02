@@ -32,3 +32,7 @@ Wool is cheap, so you do not need to worry about spending much money to craft a 
 > **Note:** Important resources such as **iron ore, diamonds and other ores/materials cannot be bought from /shop**. These resources must be obtained normally.
 
 > Keep the rest of the rifle recipe exactly the same. Only replace the wool depending on which rifle you want to craft.
+
+<p align="center">
+  <img src="Assets/Riflecraft.png" alt="Craft Image Example" width="300" />
+</p>
