@@ -5,7 +5,7 @@ The unofficial AeternaSMP Wiki made by a Staff. Find everything you need to know
 
 <p align="center"><small>
   <a href="../Nation.md">
-    <img src="../Assets/svg-icon-button-bg-generator%20%281%29.svg" alt="Nation" />
+    <img src="/Assets/svg-icon-button-bg-generator%20%281%29.svg" alt="Nation" />
   </a>
   &nbsp;
 </small></p>
