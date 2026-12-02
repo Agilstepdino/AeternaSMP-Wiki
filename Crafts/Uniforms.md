@@ -1,8 +1,8 @@
-# AETERNA SMP — MILITARY UNIFORM GUIDE
+
 
 You can craft 10 different historical military uniforms using Leather and special Uniform Keys.
 
-** HOW TO GET UNIFORM KEYS**
+**HOW TO GET UNIFORM KEYS**
 
 Open `/shop` → **Uniform Keys**
 
