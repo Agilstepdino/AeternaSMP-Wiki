@@ -76,7 +76,7 @@ Media account: (if you have one)
 
 Experience (you can use other geopol servers for this):
 
-Who to ping: @Nation Manager
+Who to ping: <@&1544663174656041080>  
 ```
 
 ---
