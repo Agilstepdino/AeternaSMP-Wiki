@@ -3,6 +3,9 @@ The unofficial AeternaSMP Wiki made by a Staff. Find everything you need to know
 
 # This is a CC BY-ND 4.0 licensed wiki
 
-
-<a href="/Nations/Nation.md">Nation (Registration, Expansion, Unions ...)
-</a>
+<p align="center"><small>
+  <a href="../Nation.md">
+    <img src="../Assets/svg-icon-button-bg-generator%20%281%29.svg" alt="Nation" />
+  </a>
+  &nbsp;
+</small></p>
