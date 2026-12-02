@@ -55,12 +55,12 @@ Each armor piece consumes one Uniform Key. All four pieces must use the same num
   <img src="Assets/unichest.png" alt="Chestplates Craft" width="300" />
 </p>
 
-# Leggings
+## Leggings
 <p align="center">
   <img src="Assets/unilegg.png" alt="Leggings Craft" width="300" />
 </p>
 
-# Boots
+## Boots
 <p align="center">
   <img src="Assets/uniboots.png" alt="Boots Craft" width="300" />
 </p>
