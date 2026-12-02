@@ -1,3 +1,12 @@
+<p align="center">
+  <a href="../README.md">Menu 🏠</a>
+  &nbsp;&nbsp;
+</p>
+<p align="center">
+  <a href="../Crafts/Craft.md">Back to Folder Crafts</a>
+  &nbsp;&nbsp;
+</p>
+
 ## Rifle Crafting
 
 All bolt-action rifles use the **same crafting recipe** shown above.
