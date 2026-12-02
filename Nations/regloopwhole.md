@@ -9,5 +9,8 @@
 
 
 #
+#
+> Q : Can I re-register if I have more members ?
+R : No you cannot, if 
 
 
