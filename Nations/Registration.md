@@ -1,3 +1,13 @@
+<p align="center">
+  <a href="../README.md">Menu 🏠</a>
+  &nbsp;&nbsp;
+</p>
+<p align="center">
+  <a href="../Nations/Nation.md">Back to Folder Nation</a>
+  &nbsp;&nbsp;
+</p>
+
+---
 # Nation Registration Guide
 
 Welcome to the Aeterna Nation Registration Wiki. This guide covers the step-by-step process for creating and registering your nation, along with the land calculation rules and claim formatting requirements.
