@@ -2,6 +2,6 @@
 
 ## Everything related to nations :
 
-[![Registration](https://img.shields.io/badge/WIKI-Registration.md-1f6feb?style=for-the-badge)](Registration.md) &nbsp;
-[![Union](https://img.shields.io/badge/WIKI-Union.md-238636?style=for-the-badge)](Union.md) &nbsp;
-[![Expansion](https://img.shields.io/badge/WIKI-Expansion.md-8957e5?style=for-the-badge)](Expansion.md)
+[![Registration](/Assets/svg-icon-button-bg-generator(2).svg)](Registration.md)
+[![Union](/Assets/svg-icon-button-bg-generator(3).svg)](Union.md)
+[![Expansion](/Assets/svg-icon-button-bg-generator(4).svg)](Expansion.md)
