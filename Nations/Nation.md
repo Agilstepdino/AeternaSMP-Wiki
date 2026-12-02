@@ -3,15 +3,9 @@
 ## Everything related to nations :
 
 <p align="center">
-  <a href="Registration.md">
-    <img src="../Assets/svg-icon-button-bg-generator%20%282%29.svg" alt="Registration" />
-  </a>
-  &nbsp;
-  <a href="../Union.md">
-    <img src="../Assets/svg-icon-button-bg-generator%20%283%29.svg" alt="Union" />
-  </a>
-  &nbsp;
-  <a href="../Expansion.md">
-    <img src="../Assets/svg-icon-button-bg-generator%20%284%29.svg" alt="Expansion" />
-  </a>
+  <a href="Registration.md"><img src="../Assets/btn-registration.svg" alt="Registration" /></a>
+  &nbsp;&nbsp;
+  <a href="Union.md"><img src="../Assets/btn-union.svg" alt="Union" /></a>
+  &nbsp;&nbsp;
+  <a href="Expansion.md"><img src="../Assets/btn-expansion.svg" alt="Expansion" /></a>
 </p>
