@@ -1,7 +1,7 @@
 <p align="center">
   <img src="Assets/wiki.png" alt="AeternaSMP Wiki - Wiki and Help" width="800" />
 </p>
-# AeternaSMP-Wiki
+
 The unofficial AeternaSMP Wiki made by a Staff. Find everything you need to know about the server, including world information, nations, politics, economy, gameplay guides, rules, and server features.
 
 # This is a CC BY-ND 4.0 licensed wiki
