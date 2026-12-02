@@ -34,5 +34,5 @@ Wool is cheap, so you do not need to worry about spending much money to craft a 
 > Keep the rest of the rifle recipe exactly the same. Only replace the wool depending on which rifle you want to craft.
 
 <p align="center">
-  <img src="Assets/Riflecraft.png" alt="Craft Image Example" width="300" />
+  <img src="Assets/riflecraft.png" alt="Craft Image Example" width="300" />
 </p>
