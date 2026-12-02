@@ -36,3 +36,12 @@ Wool is cheap, so you do not need to worry about spending much money to craft a 
 <p align="center">
   <img src="Assets/riflecraft.png" alt="Craft Image Example" width="300" />
 </p>
+
+### 🛠️ One Rifle Requires:
+- **1x Stick**
+- **1x Diamond**
+- **2x Iron Ingots**
+- **1x Gold Ingot**
+- **1x Required Wool Color**
+
+> The wool color depends on which rifle you want to craft.
