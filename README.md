@@ -8,17 +8,11 @@ The unofficial AeternaSMP Wiki made by a Staff. Find everything you need to know
 Welcome to the unofficial Aeterna documentation. 
 
 <p align="center">
-  <a href="Nations/Nation.md">
-    <img src="https://img.shields.io/badge/Nations-Explore-185FA5?style=for-the-badge&logoColor=white" alt="Nation" />
-  </a>
+  <a href="Nations/Nation.md"><img src="Assets/btn-nation.svg" alt="Nation" /></a>
   &nbsp;&nbsp;
-  <a href="Crafts.md">
-    <img src="https://img.shields.io/badge/Crafts-Recipes-854F0B?style=for-the-badge&logoColor=white" alt="Crafts" />
-  </a>
+  <a href="Crafts.md"><img src="Assets/btn-crafts.svg" alt="Crafts" /></a>
   &nbsp;&nbsp;
-  <a href="Plugins.md">
-    <img src="https://img.shields.io/badge/Plugins-Commands-1F6FEB?style=for-the-badge&logoColor=white" alt="Plugins" />
-  </a>
+  <a href="Plugins.md"><img src="Assets/btn-plugins.svg" alt="Plugins" /></a>
 </p>
 
 ---
