@@ -8,11 +8,11 @@ The unofficial AeternaSMP Wiki made by a Staff. Find everything you need to know
 Welcome to the unofficial Aeterna documentation. 
 
 <p align="center">
-  <a href="Nations/Nation.md"><img src="Assets/btn-nation.svg" alt="Nation" /></a>
+  <a href="Nations/Nation.md"><img src="Assets/btn-nations.svg" alt="Nation" /></a>
   &nbsp;&nbsp;
   <a href="Crafts.md"><img src="Assets/btn-crafts.svg" alt="Crafts" /></a>
   &nbsp;&nbsp;
-  <a href="Plugins.md"><img src="Assets/btn-plugins.svg" alt="Plugins" /></a>
+  <a href="Plugins.md"><img src="Assets/btn-plugin.svg" alt="Plugins" /></a>
 </p>
 
 ---
