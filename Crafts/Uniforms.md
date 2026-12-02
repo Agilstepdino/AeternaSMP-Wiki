@@ -1,4 +1,11 @@
-
+<p align="center">
+  <a href="../README.md">Menu 🏠</a>
+  &nbsp;&nbsp;
+</p>
+<p align="center">
+  <a href="../Crafts/Craft.md">Back to Folder Crafts</a>
+  &nbsp;&nbsp;
+</p>
 
 You can craft 10 different historical military uniforms using Leather and special Uniform Keys.
 
