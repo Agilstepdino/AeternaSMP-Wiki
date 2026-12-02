@@ -10,9 +10,9 @@ Welcome to the unofficial Aeterna documentation.
 <p align="center">
   <a href="Nations/Nation.md"><img src="Assets/btn-nations.svg" alt="Nation" /></a>
   &nbsp;&nbsp;
-  <a href="Crafts.md"><img src="Assets/btn-crafts.svg" alt="Crafts" /></a>
+  <a href="Crafrs/Craft.md"><img src="Assets/btn-crafts.svg" alt="Crafts" /></a>
   &nbsp;&nbsp;
-  <a href="Plugins.md"><img src="Assets/btn-plugin.svg" alt="Plugins" /></a>
+  <a href="Plugins/Plugin.md"><img src="Assets/btn-plugin.svg" alt="/Plugins" /></a>
 </p>
 
 ---
@@ -20,13 +20,13 @@ Welcome to the unofficial Aeterna documentation.
 ## Quick Overview
 
 * **[Nations](Nations/Nation.md):** Rules for creating a nation, calculating starting territory, drawing CalcMaps claims, and submitting your registration.
-* **[Crafts](Crafts.md):** Custom items, crafting recipes, and special gear available on the server.
-* **[Plugins](Plugins.md):** Commands, mechanics, and guides for the plugins running on Aeterna.
+* **[Crafts](Crafts/Craft.md):** Custom items, crafting recipes, and special gear available on the server.
+* **[Plugins](Plugins/Plugin.md):** Commands, mechanics, and guides for the plugins running on Aeterna.
 
 ---
 
 ## Getting Started
 
 1. Read the **[Nations](Nations/Nation.md)** guide to understand land limits and claim rules.
-2. Check **[Crafts](Crafts.md)** and **[Plugins](Plugins.md)** to see what custom features and commands are available in-game.
+2. Check **[Crafts](Crafts/Craft.md)** and **[Plugins](Plugins/Plugin.md)** to see what custom features and commands are available in-game.
 3. Join the Discord server and ping `@Nation Manager` when your registration is ready.>
