@@ -8,6 +8,8 @@
 </p>
 
 ---
+
+-# If you have forgot your media account while registering (**has not put it into the template**) or created one, you should check <a href="../Nations/Expansions.md">Expansions - Media Account</a>
 # Nation Registration Guide
 
 Welcome to the Aeterna Nation Registration Wiki. This guide covers the step-by-step process for creating and registering your nation, along with the land calculation rules and claim formatting requirements.
