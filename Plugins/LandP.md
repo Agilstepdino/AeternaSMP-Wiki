@@ -1,4 +1,4 @@
-p align="center">
+<p align="center">
   <a href="../README.md">Menu 🏠</a>
   &nbsp;&nbsp;
 </p>
