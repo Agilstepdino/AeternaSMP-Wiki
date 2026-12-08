@@ -1,94 +1,79 @@
 # Contributing to the AeternaSMP Wiki
 
-Thanks for helping make this wiki better. You do not need to be a programmer — corrections to a single sentence are just as valuable as a whole new guide.
+Thanks for helping. The wiki is a plain static HTML site styled like the AeternaSMP website. You do not need a build tool — just edit the HTML.
 
 ## Ways to help
 
 - **Report a problem:** [open an issue](https://github.com/Agilstepdino/AeternaSMP-Wiki/issues/new/choose) if a rule is wrong, a link is broken, or something is missing.
-- **Fix it yourself:** edit a page and open a pull request. Use the *Edit* button on the website to jump straight to the right file.
+- **Fix it yourself:** edit the relevant file in `www/` and open a pull request.
 
-## Local setup
-
-The site is built with [MkDocs Material](https://squidfunk.github.io/mkdocs-material/).
-
-```bash
-git clone https://github.com/Agilstepdino/AeternaSMP-Wiki.git
-cd AeternaSMP-Wiki
-python -m pip install -r requirements.txt
-mkdocs serve
-```
-
-Open <http://127.0.0.1:8000> to preview. The server reloads when you save a file.
-
-Before opening a pull request, check the build:
-
-```bash
-mkdocs build --strict
-```
-
-`--strict` turns warnings (for example, broken internal links) into errors. The CI workflow runs the same check.
-
-## Where files go
+## Site structure
 
 ```text
-docs/
-  index.md              Home page
-  about.md              Disclaimer, links, license
-  nations/              Registration, expansions, unions, loopholes
-  crafts/               Rifles, uniforms, and other custom items
-  plugins/              Plugin commands and mechanics
-  assets/               Images and custom CSS
-mkdocs.yml              Site name, theme, navigation and plugins
+www/
+  index.html              Home
+  about.html              Disclaimer, links, license
+  nations/                Registration, expansions, unions, loopholes
+  crafts/                 Rifles, uniforms, and other custom items
+  plugins/                Plugin commands and mechanics
+  assets/
+    style.css             Shared AeternaSMP site styles
+    wiki.css              Wiki-only additions (tables, notes, cards, tabs)
+    main.js               Shared interactions: fog background, nav, theme
+    logo.png              AeternaSMP logo
+    claims/               Example CalcMaps claim diagrams
+    crafts/               Craft recipe screenshots
 ```
 
-Add pages to `docs/` and register them in the `nav:` section of `mkdocs.yml`, or they will not appear in the site menu.
+GitHub Pages serves `www/` directly. There is no generator and no Markdown step — the `.html` files are the source.
 
-## Page style guide
+## Preview locally
 
-1. Start with **one** `#` heading. Use `##` and `###` underneath. Keep heading text short and descriptive — it becomes the anchor link.
-2. Put the most important rule near the top. Follow with numbered steps or a table.
-3. Use Markdown, not raw HTML, for navigation. Internal links use relative paths such as `[Registration](registration.md)` or `[Home](../index.md)`.
-4. Use admonitions for things that must not be missed:
+```bash
+python -m http.server 8000 --directory www
+```
 
-    ```markdown
-    !!! warning "Penalty"
-        Missing the posting conditions shrinks your land.
-    ```
+Open <http://localhost:8000>. Relative links and images only work correctly when served over HTTP, so use the server rather than opening a nested page as a bare file.
 
-5. Use tables for repeated data (costs, colours, rules) and `- [ ]` task lists for checklists.
-6. Put copyable templates in fenced code blocks (` ```text ... ``` `) so nothing is lost when copying to Discord.
-7. Name files in lowercase with hyphens (`registration.md`, not `Registration-Final.md`).
-8. Add a short "Back" or "Next" link at the bottom of a page when it helps navigation.
+## Editing a page
+
+Every page follows the same shape:
+
+1. `<head>` with the Aeterna fonts, `assets/style.css` and `assets/wiki.css`.
+2. `<canvas id="bg">` for the animated fog background, plus a skip link.
+3. A shared `.site-header` with `.brand`, `.nav-toggle` and `.site-nav`.
+4. `<main id="main">` with a `.page-hero` (eyebrow + title) and a `.section .wiki-content` body.
+5. The shared `.site-footer` and `<script src="assets/main.js">`.
+
+When adding a page:
+
+- Copy an existing page at the same folder depth so the `assets/` paths stay correct (`assets/...` at the root, `../assets/...` one folder deep).
+- Add the page to the header nav **and** the footer of every page, with `aria-current="page"` on the active link.
+- Keep `<title>` as `Page name — AeternaSMP Wiki`.
+- Use the existing CSS classes: `.eyebrow`, `.lead`, `.note`, `.btn`, `.btn-alt`, `.grid`/`.card`, `.quick-links`, `.steps`, `.admonition`, `.rule-callout`.
+- Use the shared CSS variables for colour: `--amber`, `--teal`, `--plum`, `--ink`, `--fg`, `--mut`, `--line`.
+
+`assets/style.css` and `assets/main.js` come from the main AeternaSMP website. Change them only if the same change should appear there too; otherwise put wiki-specific rules in `assets/wiki.css`.
 
 ## Content rules
 
-- **Verify before publishing.** Only document commands, costs, and rules you have tested in-game or seen in an official staff announcement. If you are unsure, mark it clearly as unconfirmed instead of guessing.
-- **Cite your source** in the pull request description: a moderation announcement, a staff member's name, or a screenshot.
-- **Do not publish personal information** (Discord user IDs, real names, DMs). Role pings are fine; keep them in the plain `@Nation Manager` form in wiki text.
-- **Mark missing information honestly.** A page that says "not documented yet" is more useful than one with invented rules.
-- **Do not link to Discord CDN attachments.** Those URLs expire. Save the image under `docs/assets/` and link it locally.
-- **Always add alt text** to images so screen readers and search engines can understand them.
-- **Keep the unofficial disclaimer.** This wiki is not an official AeternaSMP publication.
-
-## Images
-
-Place images in `docs/assets/` (or a subfolder such as `docs/assets/crafts/`) and reference them relative to the Markdown file:
-
-```markdown
-![Rifle recipe](../assets/crafts/riflecraft.png)
-```
-
-Use PNG for recipes and diagrams. Keep files reasonably small; large images slow down the site for everyone.
+- **Verify before publishing.** Only document commands, costs, and rules you have tested in-game or seen in an official staff announcement. If unsure, say so clearly instead of guessing.
+- **Cite your source** in the pull request description: a staff announcement, a staff member's name, or a screenshot.
+- **Do not publish personal information** (Discord user IDs, real names, DMs). Keep role mentions in the readable `@Nation Manager` form.
+- **Mark missing information honestly.** "Not documented yet" is better than invented rules.
+- **Do not link to Discord CDN attachments.** Those URLs expire. Save images under `www/assets/` and link them locally.
+- **Always add alt text** to images.
+- **Keep the unofficial disclaimer** and the CC BY-ND 4.0 license notice.
 
 ## Pull requests
 
 1. Fork the repository and create a branch, for example `fix/expansion-wording`.
-2. Make your change and run `mkdocs build --strict`.
+2. Preview your change with the local server and check every link you touched.
 3. Commit with a clear message, e.g. `docs: clarify media bonus penalty`.
-4. Push your branch and open a pull request against `main`.
+4. Push and open a pull request against `main`.
 5. In the description, say **what changed, why, and where you verified the information**.
 
-A maintainer reviews for accuracy, style, and broken links before merging. Merged changes to `main` are published automatically to GitHub Pages.
+Merged changes to `main` are published automatically by the GitHub Actions workflow.
 
 ## License
 

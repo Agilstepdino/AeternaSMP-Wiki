@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Loopholes & edge cases — AeternaSMP Wiki</title>
+  <meta name="description" content="Loopholes &amp; edge cases: guides and reference for AeternaSMP players.">
+  <meta name="theme-color" content="#070c0d">
+  <link rel="icon" href="../assets/logo.png" type="image/png">
+  <script>document.documentElement.classList.add('js');</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/style.css?v=1">
+  <link rel="stylesheet" href="../assets/wiki.css?v=1">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <canvas id="bg" aria-hidden="true"></canvas>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="../index.html" aria-label="AeternaSMP Wiki home">
+        <img src="../assets/logo.png" alt="" width="112" height="112">
+        <span class="brand-name">AeternaSMP <span class="brand-wiki">Wiki</span></span>
+      </a>
+      <button class="nav-toggle" id="navToggle" type="button" aria-expanded="false" aria-controls="siteNav" aria-label="Open navigation">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="site-nav" id="siteNav" aria-label="Main navigation">
+        <a href="../index.html">Home</a>
+        <a href="../nations/index.html" aria-current="page">Nations</a>
+        <a href="../crafts/index.html">Crafts</a>
+        <a href="../plugins/index.html">Plugins</a>
+        <a href="../about.html">About</a>
+        <a href="https://map.aeternasmp.com" target="_blank" rel="noopener">Map</a>
+        <a class="nav-cta" href="https://discord.gg/aeternasmp" target="_blank" rel="noopener"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 11.5a8.5 8.5 0 0 1-8.5 8.5H4l2.2-3.3A8.5 8.5 0 1 1 20.5 11.5Z"/><circle cx="8.7" cy="11.5" r=".9" fill="currentColor" stroke="none"/><circle cx="12" cy="11.5" r=".9" fill="currentColor" stroke="none"/><circle cx="15.3" cy="11.5" r=".9" fill="currentColor" stroke="none"/></svg> Discord</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    <section class="page-hero">
+      <div class="wrap">
+        <p class="eyebrow">Nations / Edge cases</p>
+        
+        <h1>Loopholes & edge cases</h1>
+      </div>
+    </section>
+    <section class="section section--tight">
+      <div class="wrap wiki-content">
+<p>Short answers to the questions that come up most often around re-registration, land transfers, and alt accounts. The goal is to keep the rules clear so nobody gains land by accident or on purpose.</p>
+<h2 id="can-i-re-register-if-i-have-more-members">Can I re-register if I have more members?</h2>
+<p><strong>No — not if you are relocating within the same area.</strong> Re-registering there does not give you a fresh land calculation.</p>
+<p>If you move your nation to a genuinely different region (for example, from the UK to Spain), you may use the member count for the new location. If you later move back to the UK, the old member count is used again.</p>
+<div class="admonition example">
+<p class="admonition-title">How it works</p>
+<table>
+<thead>
+<tr>
+<th>Situation</th>
+<th>Member count used</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Re-register in the same place</td>
+<td>Not allowed — no new calculation</td>
+</tr>
+<tr>
+<td>Move from the UK to Spain</td>
+<td>New calculation for Spain</td>
+</tr>
+<tr>
+<td>Move back to the UK</td>
+<td>Original UK calculation</td>
+</tr>
+</tbody>
+</table>
+</div>
+<h2 id="can-i-give-land-to-someone-so-they-can-create-a-nation">Can I give land to someone so they can create a nation?</h2>
+<p>This has <strong>not been confirmed yet</strong> — the original note said it was waiting for an answer from higher staff authority.</p>
+<div class="admonition question">
+<p class="admonition-title">Need a definitive answer?</p>
+<p>Ask in Discord and ping <code>@Nation Manager</code>. Once there is an official answer, <a href="https://github.com/Agilstepdino/AeternaSMP-Wiki/blob/main/www/nations/loopholes.html">update this page</a> so everyone can find it.</p>
+</div>
+<h2 id="can-i-register-a-new-nation-with-an-alt-account">Can I register a new nation with an alt account?</h2>
+<p><strong>No.</strong> Using an alt account to create a second nation can result in:</p>
+<ul>
+<li>the alt account being banned from the server,</li>
+<li>the nation created with it being disbanded,</li>
+<li>a leadership ban for your main account — you cannot lead or co-lead any nation on AeternaSMP again.</li>
+</ul>
+<hr>
+<p><strong>Back:</strong> <a href="unions.html">Unions</a> · <a href="index.html">Nations overview</a></p>
+      </div>
+    </section>
+  </main>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a class="brand" href="../index.html" aria-label="AeternaSMP Wiki home">
+          <img src="../assets/logo.png" alt="" width="112" height="112">
+          <span class="brand-name">AeternaSMP Wiki</span>
+        </a>
+        <p>A player-facing reference for the Aeterna geopolitics server: nations, crafts, plugins and more.</p>
+      </div>
+      <div class="footer-col">
+        <p class="footer-heading">Explore</p>
+        <a href="../index.html">Home</a>
+        <a href="../nations/index.html">Nations</a>
+        <a href="../crafts/index.html">Crafts</a>
+        <a href="../plugins/index.html">Plugins</a>
+        <a href="../about.html">About &amp; license</a>
+      </div>
+      <div class="footer-col">
+        <p class="footer-heading">Connect</p>
+        <a href="https://discord.gg/aeternasmp" target="_blank" rel="noopener">Discord</a>
+        <a href="https://map.aeternasmp.com" target="_blank" rel="noopener">Live world map</a>
+        <a href="https://aeternasmp.com" target="_blank" rel="noopener">AeternaSMP website</a>
+        <a href="https://github.com/Agilstepdino/AeternaSMP-Wiki" target="_blank" rel="noopener">Wiki source on GitHub</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; AeternaSMP Wiki &middot; Content licensed <a href="https://creativecommons.org/licenses/by-nd/4.0/">CC BY-ND 4.0</a></p>
+      <p class="disclaimer">Unofficial wiki. Not affiliated with AeternaSMP management, Mojang or Microsoft.</p>
+    </div>
+  </div>
+</footer>
+  <script src="../assets/main.js"></script>
+</body>
+</html>

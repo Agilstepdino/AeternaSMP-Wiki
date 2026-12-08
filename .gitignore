@@ -1,5 +1,6 @@
-# MkDocs build output
+# Local preview / temporary files
 site/
+*.log
 
 # Python
 __pycache__/
