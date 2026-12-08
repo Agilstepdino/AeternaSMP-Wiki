@@ -1,3 +1,5 @@
+<p class="eyebrow">Plugins / Overview</p>
+
 # Plugins
 
 Server plugins add the commands and mechanics that make AeternaSMP more than vanilla Minecraft — land claiming, shops, nation tools, and custom items.

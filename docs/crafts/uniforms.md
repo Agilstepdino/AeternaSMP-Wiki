@@ -1,3 +1,5 @@
+<p class="eyebrow">Crafts / Uniforms</p>
+
 # Uniforms
 
 Craft historical military uniforms from leather and numbered Uniform Keys.

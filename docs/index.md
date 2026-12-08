@@ -1,11 +1,17 @@
+<p class="eyebrow">The unofficial wiki</p>
+
+<img class="hero-logo" src="assets/logo.png" alt="AeternaSMP logo" width="100" />
+
 # AeternaSMP Wiki
 
-![AeternaSMP Wiki banner](assets/wiki.png)
+<p class="hero-slogan">Everything you need to know about <em>Aeterna</em>.</p>
 
 !!! info "Unofficial, community-facing documentation"
     This wiki is written by a member of the AeternaSMP staff for players. It is **not** an official publication of AeternaSMP management. Server rules can change at any time — when in doubt, follow the instructions posted in Discord and ask a staff member.
 
 A quick-reference guide to the Aeterna geopolitics server: how to found and grow a nation, what you can craft, which plugins are installed, and where to find the live map.
+
+[Open live map](https://map.aeternasmp.com){ .btn .btn-alt } &nbsp; [Join our Discord](https://discord.gg/aeternasmp){ .btn }
 
 ## Start here
 
