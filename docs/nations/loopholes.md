@@ -1,3 +1,5 @@
+<p class="eyebrow">Nations / Edge cases</p>
+
 # Loopholes & edge cases
 
 Short answers to the questions that come up most often around re-registration, land transfers, and alt accounts. The goal is to keep the rules clear so nobody gains land by accident or on purpose.

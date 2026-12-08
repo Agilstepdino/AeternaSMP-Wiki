@@ -1,3 +1,5 @@
+<p class="eyebrow">Crafts / Overview</p>
+
 # Crafts
 
 A reference for custom items and recipes on AeternaSMP. Recipes here are server-specific — they do not necessarily match vanilla Minecraft or other servers.

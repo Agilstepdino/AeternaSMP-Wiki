@@ -1,7 +1,7 @@
 <meta name="google-site-verification" content="D2FYtqcfzEH1J2SD3Nu86AXnkd9W9YqdoUjABu0Idbw" />
 
 <p align="center">
-  <img src="docs/assets/wiki.png" alt="AeternaSMP Wiki" width="760" />
+  <img src="docs/assets/logo.png" alt="AeternaSMP" width="96" />
 </p>
 
 <p align="center">

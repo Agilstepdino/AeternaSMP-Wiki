@@ -1,3 +1,5 @@
+<p class="eyebrow">Nations / Expansions</p>
+
 # Expansions
 
 Ways to add territory after your nation has been registered.
