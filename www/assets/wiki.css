@@ -90,9 +90,76 @@ input[type="checkbox"] { accent-color: var(--teal); width: 17px; height: 17px; }
 .btn-alt { background: transparent; color: var(--fg); border: 1px solid var(--line-strong); box-shadow: none; }
 .btn-alt:hover { background: rgba(255, 255, 255, .035); border-color: rgba(255, 180, 92, .6); color: var(--amber); }
 
+/* Home hero */
+.hero-banner {
+  display: block;
+  width: min(100%, 780px);
+  height: auto;
+  margin: 10px auto 26px;
+  border: 0;
+  border-radius: 0;
+  filter: drop-shadow(0 24px 50px rgba(255, 180, 92, .22));
+}
+.hero-actions { display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; margin-top: 26px; }
+
+/* Better back navigation */
+.wiki-back {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 0 0 26px;
+  padding: 10px 16px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: rgba(11, 18, 20, .6);
+  font: 600 .85rem/1.2 var(--body);
+}
+.wiki-back a { color: var(--teal); text-decoration: none; }
+.wiki-back a:hover { color: var(--amber); }
+.wiki-back-sep { color: var(--mut); opacity: .6; }
+.wiki-actions { display: flex; flex-wrap: wrap; gap: 12px; margin: 22px 0; }
+.wiki-actions .btn { margin: 0; }
+
+/* Copy buttons on code blocks */
+.highlight { position: relative; }
+.copy-code {
+  position: absolute;
+  top: 10px;
+  right: 12px;
+  z-index: 2;
+  padding: 6px 14px;
+  border: 1px solid var(--line-strong);
+  border-radius: 999px;
+  background: rgba(7, 12, 13, .9);
+  color: var(--amber);
+  font: 700 .75rem/1 var(--body);
+  cursor: pointer;
+  transition: background .2s ease, border-color .2s ease, color .2s ease;
+}
+.copy-code:hover { background: rgba(255, 180, 92, .12); border-color: var(--amber); }
+.copy-code.copied { color: var(--teal); border-color: var(--teal); }
+
+/* Interactive checklists */
+.wiki-checklist {
+  border: 1px solid var(--line);
+  border-left: 2px solid var(--teal);
+  border-radius: 0 16px 16px 0;
+  background: rgba(11, 18, 20, .6);
+  padding: 20px 24px;
+  margin: 34px 0;
+}
+.wiki-checklist h2 { margin-top: 0; }
+ul.checklist, ul.interactive-checklist { list-style: none; padding: 0; margin: 16px 0 0; display: grid; gap: 10px; }
+ul.checklist li, ul.interactive-checklist li { margin: 0; }
+.checklist label, .interactive-checklist label { cursor: pointer; color: var(--mut); }
+.check-input { accent-color: var(--teal); width: 18px; height: 18px; margin-right: 8px; vertical-align: -.2em; cursor: pointer; }
+.check-input:checked + span, .checklist li:has(.check-input:checked) label { text-decoration: line-through; opacity: .6; }
+
 /* Small screens */
 @media (max-width: 620px) {
   .grid { grid-template-columns: 1fr; }
   .card { padding: 22px; }
   .wiki-content h1 { font-size: clamp(2.4rem, 11vw, 3.4rem); }
+  .hero-actions { justify-content: flex-start; }
+  .wiki-back { border-radius: 12px; }
 }
