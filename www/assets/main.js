@@ -351,3 +351,28 @@
   var header = document.querySelector('.header-inner');
   if (header) header.insertBefore(btn, header.querySelector('.nav-toggle') || header.querySelector('.site-nav') || null);
 })();
+
+/* ------------------------------------------------------------------
+   Wiki compatibility: keep the original .md links usable on an HTML site,
+   and fall back to the local claim examples when old Discord images expire.
+   ------------------------------------------------------------------ */
+(function () {
+  'use strict';
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest ? e.target.closest('a[href]') : null;
+    if (!a) return;
+    var href = a.getAttribute('href');
+    if (!href || !/\.md(?=#|$)/.test(href)) return;
+    a.setAttribute('href', href.replace(/\.md(?=#|$)/, '.html'));
+  });
+
+  document.querySelectorAll('img[src*="cdn.discordapp.com/attachments/"]').forEach(function (img) {
+    img.addEventListener('error', function () {
+      img.onerror = null;
+      var fallback = /1574819607620096141/.test(img.src)
+        ? '../assets/claims/valid-claim.svg'
+        : '../assets/claims/invalid-claim.svg';
+      img.src = fallback;
+    });
+  });
+})();
