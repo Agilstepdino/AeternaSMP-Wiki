@@ -1,0 +1,33 @@
+name: Suggest a new page
+description: Propose documentation for a missing topic or section.
+title: "[New page]: "
+labels: ["enhancement", "documentation"]
+body:
+  - type: input
+    id: topic
+    attributes:
+      label: Topic
+      placeholder: "e.g. Economy and shop prices"
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why is this useful?
+      description: Who would use it and what question would it answer?
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Information you already have
+      description: Rules, commands, numbers, images, or links you can provide.
+    validations:
+      required: false
+  - type: input
+    id: source
+    attributes:
+      label: Source
+      description: Where did the information come from? (staff announcement, in-game, etc.)
+    validations:
+      required: false
