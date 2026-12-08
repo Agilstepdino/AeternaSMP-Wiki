@@ -376,3 +376,65 @@
     });
   });
 })();
+
+/* ------------------------------------------------------------------
+   Wiki utilities: copy templates and remember checklist progress
+   ------------------------------------------------------------------ */
+(function () {
+  'use strict';
+  function copyText(text) {
+    if (navigator.clipboard && window.isSecureContext) return navigator.clipboard.writeText(text);
+    return new Promise(function (resolve, reject) {
+      var area = document.createElement('textarea');
+      area.value = text;
+      area.setAttribute('readonly', '');
+      area.style.position = 'fixed';
+      area.style.opacity = '0';
+      document.body.appendChild(area);
+      area.select();
+      var ok = false;
+      try { ok = document.execCommand('copy'); } catch (e) { ok = false; }
+      document.body.removeChild(area);
+      ok ? resolve() : reject(new Error('copy failed'));
+    });
+  }
+  document.querySelectorAll('.highlight').forEach(function (block) {
+    var code = block.querySelector('code');
+    if (!code) return;
+    var btn = document.createElement('button');
+    btn.type = 'button';
+    btn.className = 'copy-code';
+    btn.textContent = 'Copy';
+    btn.setAttribute('aria-label', 'Copy template to clipboard');
+    btn.addEventListener('click', function () {
+      copyText(code.textContent).then(function () {
+        btn.textContent = 'Copied';
+        btn.classList.add('copied');
+        window.setTimeout(function () { btn.textContent = 'Copy'; btn.classList.remove('copied'); }, 1800);
+      }, function () {
+        btn.textContent = 'Selected — press Ctrl+C';
+        var range = document.createRange();
+        range.selectNodeContents(code);
+        var sel = window.getSelection();
+        if (sel) { sel.removeAllRanges(); sel.addRange(range); }
+        window.setTimeout(function () { btn.textContent = 'Copy'; }, 2200);
+      });
+    });
+    block.appendChild(btn);
+  });
+})();
+
+(function () {
+  'use strict';
+  var KEY = 'aeterna-wiki-checks';
+  var state = {};
+  try { state = JSON.parse(localStorage.getItem(KEY) || '{}') || {}; } catch (e) {}
+  document.querySelectorAll('input.check-input[data-check]').forEach(function (el) {
+    var id = el.getAttribute('data-check');
+    if (state[id]) el.checked = true;
+    el.addEventListener('change', function () {
+      state[id] = el.checked;
+      try { localStorage.setItem(KEY, JSON.stringify(state)); } catch (e) {}
+    });
+  });
+})();
