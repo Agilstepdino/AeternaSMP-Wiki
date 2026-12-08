@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="300" viewBox="0 0 480 300" role="img" aria-label="Schematic CalcMaps screenshot with the size bar cropped out">
+  <rect width="480" height="300" rx="8" fill="#f5f5f5" stroke="#b0bec5" stroke-width="2"/>
+  <rect x="16" y="16" width="448" height="268" rx="4" fill="#ffffff" stroke="#cfd8dc"/>
+  <rect x="16" y="16" width="448" height="34" rx="4" fill="#eceff1"/>
+  <circle cx="32" cy="33" r="5" fill="#ef5350"/>
+  <circle cx="48" cy="33" r="5" fill="#ffa726"/>
+  <circle cx="64" cy="33" r="5" fill="#66bb6a"/>
+  <text x="90" y="38" font-family="Arial, sans-serif" font-size="13" fill="#546e7a">calcmaps.com/map-area</text>
+
+  <!-- Cropped away: dashed placeholder where the size bar should be -->
+  <rect x="28" y="60" width="424" height="32" rx="4" fill="#ffebee" stroke="#ef5350" stroke-width="2" stroke-dasharray="6 4"/>
+  <text x="42" y="81" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#c62828">Size bar cropped out — cannot verify</text>
+
+  <!-- Schematic map, zoomed so the bar is missing -->
+  <rect x="28" y="104" width="424" height="168" fill="#e3f2fd"/>
+  <g stroke="#bbdefb" stroke-width="1">
+    <path d="M108 104v168M188 104v168M268 104v168M348 104v168"/>
+    <path d="M28 146h424M28 188h424M28 230h424"/>
+  </g>
+  <path d="M96 132 H332 V188 H268 V240 H140 V196 H96 Z" fill="#c8e6c9" stroke="#2e7d32" stroke-width="3"/>
+  <text x="154" y="190" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#1b5e20">YOUR CLAIM</text>
+  <text x="42" y="285" font-family="Arial, sans-serif" font-size="12" fill="#c62828">Re-take the screenshot with the area information included.</text>
+</svg>
