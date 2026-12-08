@@ -1,3 +1,5 @@
+<p class="eyebrow">Crafts / Rifles</p>
+
 # Rifle crafting
 
 All bolt-action rifles share **one recipe**. The only difference between models is the wool colour placed in the top-left slot.

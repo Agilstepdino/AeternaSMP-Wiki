@@ -11,28 +11,23 @@ edit_uri: edit/main/docs/
 
 docs_dir: docs
 extra_css:
-  - assets/custom.css
+  - assets/aeterna.css
 copyright: >-
   Unofficial, fan-made wiki. Not affiliated with AeternaSMP management.
   Content licensed under CC BY-ND 4.0.
 
 theme:
   name: material
+  language: en
+  logo: assets/logo.png
+  favicon: assets/logo.png
+  font:
+    text: Figtree
+    code: Roboto Mono
   palette:
-    - media: "(prefers-color-scheme: light)"
-      scheme: default
+    - scheme: slate
       primary: blue grey
       accent: amber
-      toggle:
-        icon: material/brightness-7
-        name: Switch to dark mode
-    - media: "(prefers-color-scheme: dark)"
-      scheme: slate
-      primary: blue grey
-      accent: amber
-      toggle:
-        icon: material/brightness-4
-        name: Switch to light mode
   features:
     - navigation.tabs
     - navigation.top
@@ -88,6 +83,9 @@ nav:
 
 extra:
   social:
+    - icon: fontawesome/brands/discord
+      link: https://discord.gg/aeternasmp
+      name: Join the AeternaSMP Discord
     - icon: fontawesome/brands/github
       link: https://github.com/Agilstepdino/AeternaSMP-Wiki
       name: Wiki source on GitHub

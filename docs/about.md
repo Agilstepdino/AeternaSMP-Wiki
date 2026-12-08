@@ -1,3 +1,5 @@
+<p class="eyebrow">About / This wiki</p>
+
 # About this wiki
 
 AeternaSMP Wiki is a player-facing reference for the AeternaSMP Minecraft geopolitics server. It collects the rules and recipes that are otherwise scattered across Discord messages.
@@ -18,6 +20,8 @@ AeternaSMP Wiki is a player-facing reference for the AeternaSMP Minecraft geopol
 | Resource | Link |
 | --- | --- |
 | Wiki source and issues | [GitHub repository](https://github.com/Agilstepdino/AeternaSMP-Wiki) |
+| Discord community | [discord.gg/aeternasmp](https://discord.gg/aeternasmp) |
+| Server website | [aeternasmp.com](https://aeternasmp.com) |
 | Live world map | [map.aeternasmp.com](https://map.aeternasmp.com) |
 | Area calculator used for claims | [CalcMaps](https://www.calcmaps.com/map-area/) |
 | How to help | [CONTRIBUTING.md](https://github.com/Agilstepdino/AeternaSMP-Wiki/blob/main/CONTRIBUTING.md) |

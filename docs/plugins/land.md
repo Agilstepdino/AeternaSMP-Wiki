@@ -1,3 +1,5 @@
+<p class="eyebrow">Plugins / Land</p>
+
 # Land plugin
 
 !!! danger "Draft page — information incomplete"

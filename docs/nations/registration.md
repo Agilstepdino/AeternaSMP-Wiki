@@ -1,3 +1,5 @@
+<p class="eyebrow">Nations / Registration</p>
+
 # Nation registration
 
 This guide covers the full process of founding a nation on AeternaSMP: working out how much land you may claim, producing a measurable claim image, and filling in the application template.
