@@ -14,7 +14,7 @@
 
 .wiki-content { max-width: 1200px; }
 .wiki-content > h1:first-child {
-  background: linear-gradient(100deg, #fff3dc 0%, var(--amber) 42%, var(--teal) 100%);
+  background: linear-gradient(100deg, #fff3dc 0%, #fffff 42%, var(--teal) 100%);
   -webkit-background-clip: text;
   background-clip: text;
   color: transparent;
