@@ -85,8 +85,8 @@ input[type="checkbox"] { accent-color: var(--teal); width: 17px; height: 17px; }
 .tabbed-set > input:checked + label + .tabbed-content { display: block; }
 
 /* Buttons */
-.btn { box-shadow: 0 14px 34px rgba(255, 180, 92, .18); }
-.btn:hover { color: #1a1206; }
+.btn { box-shadow: 0 14px 34px rgba(255, 255, 255, .18); }
+.btn:hover { color: #fff9cf; }
 .btn-alt { background: transparent; color: var(--fg); border: 1px solid var(--line-strong); box-shadow: none; }
 .btn-alt:hover { background: rgba(255, 255, 255, .035); border-color: rgba(255, 180, 92, .6); color: var(--amber); }
 
