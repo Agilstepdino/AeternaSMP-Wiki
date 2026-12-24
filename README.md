@@ -12,12 +12,6 @@
 The unofficial AeternaSMP Wiki made by a Staff. Find everything you need to know about the server, including world information, nations, politics, economy, gameplay guides, rules, and server features.
 
 # This is a CC BY-ND 4.0 licensed wiki
-Shield: [![CC BY-ND 4.0][cc-by-nd-shield]][cc-by-nd]
-
-This work is licensed under a
-[Creative Commons Attribution-NoDerivs 4.0 International License][cc-by-nd].
-
-[![CC BY-ND 4.0][cc-by-nd-image]][cc-by-nd]
 
 [cc-by-nd]: https://creativecommons.org/licenses/by-nd/4.0/
 [cc-by-nd-image]: https://licensebuttons.net/l/by-nd/4.0/88x31.png
@@ -48,3 +42,17 @@ Welcome to the unofficial Aeterna documentation.
 1. Read the **[Nations](Nations/Nation.md)** guide to understand land limits and claim rules.
 2. Check **[Crafts](Crafts/Craft.md)** and **[Plugins](Plugins/Plugin.md)** to see what custom features and commands are available in-game.
 3. Join the Discord server and ping `@Nation Manager` when your registration is ready.>
+
+---
+# 
+
+Shield: [![CC BY-NC-ND 4.0][cc-by-nc-nd-shield]][cc-by-nc-nd]
+
+This work is licensed under a
+[Creative Commons Attribution-NonCommercial-NoDerivs 4.0 International License][cc-by-nc-nd].
+
+[![CC BY-NC-ND 4.0][cc-by-nc-nd-image]][cc-by-nc-nd]
+
+[cc-by-nc-nd]: http://creativecommons.org/licenses/by-nc-nd/4.0/
+[cc-by-nc-nd-image]: https://licensebuttons.net/l/by-nc-nd/4.0/88x31.png
+[cc-by-nc-nd-shield]: https://img.shields.io/badge/License-CC%20BY--NC--ND%204.0-lightgrey.svg
